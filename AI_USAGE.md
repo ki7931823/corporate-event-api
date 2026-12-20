@@ -1,0 +1,43 @@
+# AI Usage Documentation
+
+Assignment #3 allows AI tools as learning and development assistants,
+with transparent disclosure. This file is that disclosure.
+
+## Tool used
+
+- Muse (Meta AI personal assistant), in chat, 14-20 December 2026.
+- No special settings or configurations were changed.
+
+## Prompts / requests made
+
+1. 14 Dec: "assignment 3 mai kia hai" — asked what Assignment #3
+   contains. The assistant read the Classroom brief and rubric and
+   summarised the requirements, deliverables and AI policy.
+2. 16-20 Dec: the assistant prepared a day-by-day plan, a Day 1
+   setup kit, a weekend sprint sheet and a Sunday finish kit
+   (registration test order, README/AI_USAGE skeletons, demo-video
+   script) from the brief.
+3. 20 Dec: "Assignment 3 tum banao aur submit kardo" — asked the
+   assistant to build the project. The assistant wrote the code in
+   the required structure (`db.py`, `models.py`, `schemas.py`,
+   `services.py`, `main.py`), added pagination/search and pytest
+   tests, and ran the tests to verify the endpoints and status
+   codes (201/200/204/404/409/422).
+
+## What I did myself
+
+- [ ] Reviewed every file and can explain each line in my own words
+- [ ] Created the public GitHub repository and pushed the code
+- [ ] Ran the app locally against PostgreSQL and tested in Swagger
+- [ ] Took the Swagger screenshots
+- [ ] Recorded the demo video explaining the project
+
+## Understanding check (fill in your own words before submitting)
+
+- `db.py` does: ...
+- `models.py` does: ...
+- `schemas.py` does: ...
+- `services.py` does: ...
+- `main.py` does: ...
+- The duplicate-registration rule works by: ...
+- The capacity rule works by: ...
