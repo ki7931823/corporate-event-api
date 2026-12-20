@@ -23,13 +23,24 @@ with transparent disclosure. This file is that disclosure.
    `services.py`, `main.py`), added pagination/search and pytest
    tests, and ran the tests to verify the endpoints and status
    codes (201/200/204/404/409/422).
+4. 20 Dec: "mere gmail sai github par account banado aur waha repo
+   banado" and "code repo mai push kardo" — the assistant created
+   the GitHub account/repo with me (I verified the codes myself)
+   and uploaded the code.
+5. 20 Dec: "tum screenshot banao" — my internet was too slow to
+   install Python/PostgreSQL, so the assistant ran the app and
+   took the Swagger screenshots in `screenshots/` using a local
+   SQLite database. The code itself is configured for PostgreSQL
+   (see `db.py` and `README.md`); the screenshots show real
+   responses from the running app, not mock images.
 
 ## What I did myself
 
 - [ ] Reviewed every file and can explain each line in my own words
-- [ ] Created the public GitHub repository and pushed the code
+- [x] Created the public GitHub repository (with the assistant,
+  verified the sign-in codes myself)
 - [ ] Ran the app locally against PostgreSQL and tested in Swagger
-- [ ] Took the Swagger screenshots
+- [ ] Took the Swagger screenshots (assistant took them, see above)
 - [ ] Recorded the demo video explaining the project
 
 ## Understanding check (fill in your own words before submitting)
